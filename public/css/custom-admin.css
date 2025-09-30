@@ -1,0 +1,108 @@
+/* public/css/custom-admin.css */
+
+/* Tùy chỉnh cho Admin Dashboard */
+body {
+    background-color: #f8f9fa;  /* Màu nền sáng cho toàn bộ trang */
+    font-family: 'Roboto', sans-serif;
+}
+
+h1, .card-title {
+    color: #343a40; /* Màu chữ tối cho tiêu đề */
+}
+
+.card {
+    border-radius: 10px; /* Bo góc các thẻ card */
+    border: none;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Hiệu ứng di chuyển thẻ card khi hover */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Thêm bóng mờ khi hover */
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333; /* Màu tiêu đề của các card */
+}
+
+.card-text {
+    font-size: 14px;
+    color: #777; /* Màu chữ mô tả trong card */
+}
+
+.btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Thêm bóng mờ cho các nút */
+}
+
+.btn-primary {
+    background-color: #6f42c1;  /* Màu nền của nút chính */
+    border-color: #6f42c1;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #5a34b0;
+    border-color: #5a34b0;
+}
+
+.btn-secondary {
+    background-color: #ff7f50;  /* Màu nền của nút phụ */
+    border-color: #ff7f50;
+    color: #fff;
+}
+
+.btn-secondary:hover {
+    background-color: #e5733d;
+    border-color: #e5733d;
+}
+
+.btn-success {
+    background-color: #28a745;  /* Màu nền của nút thành công */
+    border-color: #28a745;
+    color: #fff;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+    border-color: #218838;
+}
+
+.btn-info {
+    background-color: #17a2b8;  /* Màu nền của nút thông tin */
+    border-color: #17a2b8;
+    color: #fff;
+}
+
+.btn-info:hover {
+    background-color: #138496;
+    border-color: #138496;
+}
+
+.row {
+    margin-top: 30px; /* Cách đều giữa các thẻ */
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px; /* Khoảng cách giữa các thẻ card */
+}
+
+.card-container .col-md-3 {
+    flex: 1;
+    min-width: 250px;
+    max-width: 300px;
+}
